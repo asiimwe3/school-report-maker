@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Documentation — DeryCode School Report Maker</title>
+<meta name="description" content="How to use DeryCode School Report Maker: the web app, the Windows console, the teacher apps, grading schemes (PLE, UCE, UACE), report cards, backups and pricing.">
+<meta name="theme-color" content="#f4f0e7">
+<link rel="canonical" href="https://asiimwe3.github.io/school-report-maker/docs.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23112c26'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='26' fill='%23efe2c3' text-anchor='middle'%3ESR%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="logo">SR</span> School Report Maker</a>
+    <div class="navlinks">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#downloads">Downloads</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="docs.html">Docs</a>
+    </div>
+    <a class="navcta" href="app.html">Open the web app</a>
+  </div>
+</nav>
+
+<div class="wrap docs">
+  <aside class="docs-toc">
+    <b>On this page</b>
+    <a href="#start">Getting started</a>
+    <a href="#web">The web app</a>
+    <a href="#marks">Marks entry</a>
+    <a href="#grading">Grading schemes</a>
+    <a href="#results">Results and positions</a>
+    <a href="#reports">Report cards</a>
+    <a href="#desktop">The desktop apps</a>
+    <a href="#data">Data and backups</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#support">Troubleshooting</a>
+  </aside>
+
+  <main class="docs-body">
+    <h1>Documentation</h1>
+    <p class="lead">Everything you need to set up a school, enter marks and print report cards with DeryCode School Report Maker.</p>
+
+    <h2 id="start">Getting started</h2>
+    <p>There are two ways to use School Report Maker. Both follow the same steps and the same grading rules.</p>
+    <ol>
+      <li><b>The web app</b> runs in your browser at <a href="app.html">the web app</a>. Nothing to install. Create a workspace with your name, email, password and school, and it is saved in that browser.</li>
+      <li><b>The desktop apps</b> run offline on Windows and Android. Download the admin console for the school computer and the teacher app for teachers' phones or laptops from the <a href="index.html#downloads">downloads section</a>.</li>
+    </ol>
+    <div class="callout">New to it? Open the web app, create a workspace and press <b>Load a demo class</b> on the overview. You get a Senior 4 class with eight students and marks, so you can look at marks entry, results and a report card before typing your own.</div>
+
+    <h2 id="web">The web app</h2>
+    <p>The web app is a full working console that keeps your school's data in your browser's storage on this device. Work through the pages in order, from top to bottom of the sidebar.</p>
+
+    <h3>1. Create your workspace</h3>
+    <p>On first visit choose <b>Create a school workspace</b> and fill in your name, email, password, school name and district. You are signed in straight away. Next time, sign in with the same email and password.</p>
+
+    <h3>2. Add classes</h3>
+    <p>On the <b>Classes</b> page give each class a name (for example <code>Senior 4</code>), a stream if you use them (for example <code>East</code>) and a level. The level decides which subjects the class sits and which grading scheme is used:</p>
+    <div class="tbl-wrap"><table>
+      <tr><th>Level</th><th>Classes</th><th>Scheme</th></tr>
+      <tr><td>Primary</td><td>P1 to P7</td><td>PLE</td></tr>
+      <tr><td>O-Level</td><td>S1 to S4</td><td>UCE (competency-based, 2025)</td></tr>
+      <tr><td>A-Level</td><td>S5 to S6</td><td>UACE</td></tr>
+    </table></div>
+
+    <h3>3. Add subjects</h3>
+    <p>On the <b>Subjects</b> page each level has its own list. Press <b>Add standard subjects</b> to get the usual Ugandan set for that level (Mathematics, English, the sciences and so on), then remove or add any subject your school offers. Each subject has a name and a short code such as <code>MATH</code>; the code is the column heading on the results table.</p>
+
+    <h3>4. Add students</h3>
+    <p>On the <b>Students</b> page pick a class, then add learners one at a time or press <b>Paste a list</b> and paste a whole class, one name per line. Numbers at the start of a line (<code>1. Aine Mary</code>) are stripped automatically.</p>
+
+    <h2 id="marks">Marks entry</h2>
+    <p>On the <b>Marks</b> page pick a class and a subject. Every student in the class appears as a row. Type marks out of 100 and they save as you type. The <b>Final</b> percentage and <b>Grade</b> columns update on the spot.</p>
+    <div class="tbl-wrap"><table>
+      <tr><th>Level</th><th>Columns</th><th>How the final mark is worked out</th></tr>
+      <tr><td>Primary (PLE)</td><td>EOT</td><td>End of term mark out of 100</td></tr>
+      <tr><td>O-Level (UCE)</td><td>BOT, MID, EOT</td><td>Continuous assessment is 20% and the end of term exam is 80%. CA is the average of BOT and MID.</td></tr>
+      <tr><td>A-Level (UACE)</td><td>BOT, MID, EOT</td><td>Average of the marks entered, out of 100</td></tr>
+    </table></div>
+    <p>Leave a mark empty if the student was absent or the paper is not marked yet. An empty mark is never treated as a zero and the subject is left out of the average until marks exist.</p>
+
+    <h2 id="grading">Grading schemes</h2>
+    <h3>PLE — Primary Leaving Examination</h3>
+    <p>Each subject is graded 1 to 9. Lower is better.</p>
+    <div class="tbl-wrap"><table>
+      <tr><th>Marks (%)</th><th>Grade</th><th>Descriptor</th></tr>
+      <tr><td>90 – 100</td><td>1</td><td>Distinction</td></tr>
+      <tr><td>80 – 89</td><td>2</td><td>Distinction</td></tr>
+      <tr><td>70 – 79</td><td>3</td><td>Credit</td></tr>
+      <tr><td>60 – 69</td><td>4</td><td>Credit</td></tr>
+      <tr><td>50 – 59</td><td>5</td><td>Credit</td></tr>
+      <tr><td>40 – 49</td><td>6</td><td>Pass</td></tr>
+      <tr><td>30 – 39</td><td>7</td><td>Pass</td></tr>
+      <tr><td>20 – 29</td><td>8</td><td>Fail</td></tr>
+      <tr><td>0 – 19</td><td>9</td><td>Fail</td></tr>
+    </table></div>
+    <p>The aggregate is the sum of the best four subjects. The division comes from the aggregate:</p>
+    <div class="tbl-wrap"><table>
+      <tr><th>Aggregate</th><th>Division</th></tr>
+      <tr><td>4 – 12</td><td>Division 1</td></tr>
+      <tr><td>13 – 17</td><td>Division 2</td></tr>
+      <tr><td>18 – 22</td><td>Division 3</td></tr>
+      <tr><td>23 – 26</td><td>Division 4</td></tr>
+      <tr><td>27 and above</td><td>Division U</td></tr>
+    </table></div>
+
+    <h3>UCE — competency-based (2025)</h3>
+    <div class="tbl-wrap"><table>
+      <tr><th>Marks (%)</th><th>Grade</th><th>Descriptor</th></tr>
+      <tr><td>80 – 100</td><td>A</td><td>Exceptional</td></tr>
+      <tr><td>70 – 79</td><td>B</td><td>Outstanding</td></tr>
+      <tr><td>60 – 69</td><td>C</td><td>Satisfactory</td></tr>
+      <tr><td>50 – 59</td><td>D</td><td>Basic</td></tr>
+      <tr><td>0 – 49</td><td>E</td><td>Elementary</td></tr>
+    </table></div>
+    <p>The UCE result indicator is <b>Result 1</b> when the learner has at least one D or better, and <b>Result 3</b> when every subject is graded E.</p>
+
+    <h3>UACE — Advanced Certificate</h3>
+    <div class="tbl-wrap"><table>
+      <tr><th>Marks (%)</th><th>Grade</th><th>Points</th><th>Descriptor</th></tr>
+      <tr><td>80 – 100</td><td>A</td><td>6</td><td>Excellent</td></tr>
+      <tr><td>70 – 79</td><td>B</td><td>5</td><td>Very good</td></tr>
+      <tr><td>60 – 69</td><td>C</td><td>4</td><td>Good</td></tr>
+      <tr><td>50 – 59</td><td>D</td><td>3</td><td>Credit</td></tr>
+      <tr><td>40 – 49</td><td>E</td><td>2</td><td>Pass</td></tr>
+      <tr><td>30 – 39</td><td>O</td><td>1</td><td>Ordinary</td></tr>
+      <tr><td>0 – 29</td><td>F</td><td>0</td><td>Fail</td></tr>
+    </table></div>
+    <p>UACE points are the sum of the best three subjects.</p>
+
+    <h2 id="results">Results and positions</h2>
+    <p>The <b>Results</b> page shows the whole class: grade and percentage for every subject, the average, the position and the overall result.</p>
+    <ul>
+      <li><b>Average</b> is the mean of the subjects that have marks.</li>
+      <li><b>Position</b> is by average, highest first. Students with the same average share a position (1, 2, 2, 4).</li>
+      <li><b>Overall result</b> is the division and aggregate for PLE, the result indicator for UCE, and the points for UACE.</li>
+    </ul>
+
+    <h2 id="reports">Report cards</h2>
+    <p>On the <b>Reports</b> page choose a class. Every student is listed with their position and average.</p>
+    <ol>
+      <li>Press <b>Report card</b> next to a student.</li>
+      <li>Type a class teacher's comment and a head teacher's comment if you want them printed. They are kept for that student.</li>
+      <li>Press <b>Print report card</b>. The browser's print dialog opens. Choose <b>Save as PDF</b> to get a PDF file, or pick your printer.</li>
+    </ol>
+    <p>Press <b>Print all</b> to print the report cards of the whole class, one per page, in order of position.</p>
+    <p>Each card carries the school name and district, the term and year, the student's name, class and position, the marks per subject, the final percentage and grade, the teacher and head teacher comments, and signature lines.</p>
+
+    <h2 id="desktop">The desktop apps</h2>
+    <p>The desktop apps are for schools that want everything on their own computers with no browser involved. They work completely offline.</p>
+    <div class="tbl-wrap"><table>
+      <tr><th>App</th><th>Runs on</th><th>What it does</th></tr>
+      <tr><td>Admin console</td><td>Windows 10 / 11</td><td>The school office: setup, classes, subjects, students, marks, results, reports, backups</td></tr>
+      <tr><td>Teacher app</td><td>Android 7+ and Windows</td><td>Teachers enter marks for their own classes and send a small bundle file to the office</td></tr>
+    </table></div>
+    <p>In the desktop setup the console holds the school's data file. A teacher joins with an invite code from the console, marks offline on their phone or laptop, exports a bundle file and sends it to the office by USB, Bluetooth or any file share. The console imports the bundle and the marks appear with the rest of the class. The apps check for updates when they open and let you install a new version when one is out.</p>
+    <p>Downloads and the latest version numbers are on the <a href="index.html#downloads">downloads section</a> of the home page.</p>
+
+    <h2 id="data">Data and backups</h2>
+    <ul>
+      <li><b>Web app:</b> the workspace lives in this browser's local storage on this device. It is not uploaded anywhere. Clearing the browser's site data or using a different browser or device means starting again, so print or save your report cards as PDF for your records.</li>
+      <li><b>Desktop apps:</b> everything lives in one data file on the school's computer with automatic rotating backups. Copy backups to a USB drive regularly.</li>
+      <li><b>Privacy:</b> no accounts on our servers, no tracking, no analytics. Read the full <a href="privacy.html">privacy policy</a> and <a href="terms.html">terms and conditions</a>.</li>
+    </ul>
+
+    <h2 id="pricing">Pricing</h2>
+    <p>The same plans apply to the admin console, the teacher app and the web app. A licence covers one school.</p>
+    <div class="tbl-wrap"><table>
+      <tr><th>Plan</th><th>Price</th><th>What you get</th></tr>
+      <tr><td><b>Trial</b></td><td>Free, 30 days</td><td>Full desktop console + teacher app for one school — every feature unlocked, test with real data</td></tr>
+      <tr><td><b>School Licence</b></td><td>UGX 250,000 / year</td><td>Admin console on 2 computers, unlimited teacher phones, all grading schemes (PLE, UCE, UACE), free updates during the licence, WhatsApp support</td></tr>
+      <tr><td><b>Multi-Branch Premium</b></td><td>UGX 600,000 / year</td><td>Everything in School Licence for up to 5 campuses, custom report branding, priority support, grading scheme setup help</td></tr>
+    </table></div>
+    <ul>
+      <li>One licence covers one school (Premium: up to 5 campuses of one school group).</li>
+      <li>Payment via mobile money or bank to DeryCode.</li>
+      <li>Renewal reminders appear in-app before expiry.</li>
+      <li>Prices may change over time; your paid price is fixed for your licence period.</li>
+      <li>Starter, Standard and Growth tiers are available on request.</li>
+    </ul>
+
+    <h2 id="support">Troubleshooting and support</h2>
+    <h3>I signed in before but the app asks me to create a workspace again</h3>
+    <p>The workspace is stored per browser and per device. If you cleared site data, are in private browsing, or opened the page in a different browser, the old workspace is not visible. Create a new one or go back to the browser you used before.</p>
+    <h3>A mark will not save</h3>
+    <p>Marks are numbers from 0 to 100. Anything outside that range is pulled back into range, and letters are ignored. Clear the box to mark the student as not marked.</p>
+    <h3>My PLE aggregate shows a dash</h3>
+    <p>The aggregate needs at least four subjects with marks. Enter marks for the remaining subjects and the aggregate and division appear.</p>
+    <h3>Still stuck?</h3>
+    <p>WhatsApp <a href="https://wa.me/256762306675" target="_blank" rel="noopener">0762 306675</a>. Send a screenshot of what you see and we will help.</p>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 DeryCode Technologies · Kampala, Uganda</span>
+    <span>
+      <a href="app.html">Web app</a> ·
+      <a href="privacy.html">Privacy Policy</a> ·
+      <a href="terms.html">Terms &amp; Conditions</a> ·
+      <a href="https://wa.me/256762306675" target="_blank" rel="noopener">WhatsApp 0762 306675</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
