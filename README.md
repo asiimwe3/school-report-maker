@@ -1,5 +1,7 @@
 # School Report Maker
 
+Website: https://asiimwe3.github.io/school-report-maker/ (source in the `gh-pages` branch)
+
 Offline-first school report making system, in one repo:
 
 - **desktop-admin** — a fast, fully-offline Compose Desktop (JVM) console for the school administrator. No internet, no server, no accounts. One JSON file is the whole database.
